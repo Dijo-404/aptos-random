@@ -1,0 +1,14 @@
+[package]
+name = "AgriInsurance"
+version = "1.0.0"
+authors = []
+
+[addresses]
+agri_insurance = "_"
+
+[dev-addresses]
+agri_insurance = "0xCAFE"
+
+[dependencies]
+AptosFramework = { git = "https://github.com/aptos-labs/aptos-core.git", subdir = "aptos-move/framework/aptos-framework", rev = "main" }
+AptosTokenObjects = { git = "https://github.com/aptos-labs/aptos-core.git", subdir = "aptos-move/framework/aptos-token-objects", rev = "main" }
